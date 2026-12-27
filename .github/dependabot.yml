@@ -1,7 +1,10 @@
+# PAUSED: `open-pull-requests-limit: 0` turns version updates off. To resume, revert the commit that added this
+# line. Security alerts and security fixes have their own settings and are not affected here.
 version: 2
 updates:
   - package-ecosystem: github-actions
     directory: /
+    open-pull-requests-limit: 0
     schedule:
       interval: weekly
     groups:
@@ -12,6 +15,7 @@ updates:
     directories:
       - /bootstrap
       - /infra
+    open-pull-requests-limit: 0
     schedule:
       interval: weekly
     groups:
